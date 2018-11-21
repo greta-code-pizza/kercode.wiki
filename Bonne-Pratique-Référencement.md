@@ -7,5 +7,5 @@ Les images:
 
 Le nom des images doit être détaillés.
 Tous les Alt="" doivent être détaillés également. 
-(ex: < img src = "chiot.jpg" alt="chiot dalmatien en train de jouer"/> ) 
+   (ex: < img src = "chiot.jpg" alt="chiot dalmatien en train de jouer"/> ) 
                            Le alt ici est bien nommée et explicite.
