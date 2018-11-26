@@ -1,4 +1,4 @@
-**Infos utiles UX/UI à la création de notre super site:**
+# **Infos utiles UX/UI à la création de notre super site:**
 
 **>Formulaire de contact:** Le natural langage form est de plus en plus utilisé. Le but est de remplacer les traditionnels input genre "Nom:" par des phrases prédéfinies avec des champs à compléter. Exemple "Je m'appelle: ... je cherche ...." 
 
