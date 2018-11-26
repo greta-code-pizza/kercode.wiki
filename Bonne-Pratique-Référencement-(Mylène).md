@@ -43,9 +43,9 @@ Tous les Alt="" doivent être détaillés également.
 
 De manière générale, éliminez tout ce qui peut inciter vos visiteurs à ne pas faire confiance à votre site ou à le quitter :
 
-    * Les erreurs telles que les liens morts 
-(erreurs 404, à corriger avec des redirections 301) et les mauvaises informations,
-    * La présence de spam dans les commentaires,
-    * Les erreurs de grammaire et les fautes d’orthographe,
-    * Un nombre excessif d’annonces publicitaires,
-    * La présence de contenu dupliqué sur votre site.
+* Les erreurs telles que les liens morts 
+(erreurs 404, à corriger avec des redirections 301) et les mauvaises informations.
+* La présence de spam dans les commentaires.
+* Les erreurs de grammaire et les fautes d’orthographe.
+* Un nombre excessif d’annonces publicitaires.
+* La présence de contenu dupliqué sur votre site.
