@@ -28,7 +28,8 @@ Tous les Alt="" doivent être détaillés également.
     * Identifiez les mots que les internautes sont susceptibles d’employer pour rechercher
     vos pages.
     * Utilisez ces mêmes termes dans le contenu de votre site.
-    * Pour présenter les éléments les plus importants de votre site (noms, contenu, liens, etc.) 
+    * Pour présenter les éléments les plus importants de votre site 
+(noms, contenu, liens, etc.) 
     utilisez du texte plutôt que des éléments graphiques qui peuvent être mal interprétés.
     * Utiliser des attributs ALT afin d’inclure une brève description pour les images.
     * Assurez-vous que les éléments <title> et les attributs alt soient précis et 
@@ -42,7 +43,8 @@ Tous les Alt="" doivent être détaillés également.
 
 De manière générale, éliminez tout ce qui peut inciter vos visiteurs à ne pas faire confiance à votre site ou à le quitter :
 
-    * Les erreurs telles que les liens morts (erreurs 404, à corriger avec des redirections 301)
+    * Les erreurs telles que les liens morts 
+(erreurs 404, à corriger avec des redirections 301)
     et les mauvaises informations,
     * La présence de spam dans les commentaires,
     * Les erreurs de grammaire et les fautes d’orthographe,
