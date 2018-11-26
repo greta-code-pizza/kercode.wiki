@@ -9,7 +9,7 @@ Exemple: aider les gens à voir le résultat de leurs action (un bouton qui s'an
 
 **>Penser aux critères d'usabilité:** utile, utilisable, navigable, accessible, compréhensible, simple. Aider et guider la personne dans son utilisation du site.
 
-**>Provoquer 3 réactions positives **qui s'enchaînent dès la découverte du site (de l'appli)
+**>Provoquer 3 réactions positives**qui s'enchaînent dès la découverte du site (de l'appli)
 
 **>Les 4 réactions attendues en UX/UI:** -La réaction viscérale (première impression) est provoquée par le design 
                                 d'interface 
@@ -30,6 +30,8 @@ Exemple: aider les gens à voir le résultat de leurs action (un bouton qui s'an
                                   non de revenir, de recommander le site.
 
 **>Les critères fondamentaux d'un "bon" design:** innovant, rend un produit utile, est esthétique, rend un produit compréhensible, est discret, honnête, est durable, approfondi (pensé jusque dans les moindres détails), simple, épuré
+
+**Penser au design d'erreur:** qu'est ce qui se passe en cas d'erreur sur le site? comment se présente les pages d'erreurs?
 
 **>Penser à passer par les phases** d'idéation, prototype, test. Ces phases tournent en boucle jusqu'à présentation du projet final.
 
