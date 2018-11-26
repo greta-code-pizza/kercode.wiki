@@ -17,18 +17,16 @@ Tous les Alt="" doivent être détaillés également.
 
 
 **Les consignes relatives à la conception et au contenu des sites Web dixit Google** 💯 
-
-    * Hiérarchisez clairement le contenu de vos pages.
-    * Créez des liens textuels pertinents.
-    * Chaque page doit être accessible à partir d’au moins un lien textuel statique.
-    * Créez un Sitemap dont les liens pointent vers les sections les plus importantes.
-    * Limitez le nombre de liens par page.
-    * Concevez un site utile et riche en informations.
-    * Rédigez des pages présentant votre contenu de façon claire et pertinente.
-    * Identifiez les mots que les internautes sont susceptibles d’employer pour rechercher
-    vos pages.
-    * Utilisez ces mêmes termes dans le contenu de votre site.
-    * Pour présenter les éléments les plus importants de votre site(noms, contenu, liens, etc.) 
+* Hiérarchisez clairement le contenu de vos pages.
+* Créez des liens textuels pertinents.
+* Chaque page doit être accessible à partir d’au moins un lien textuel statique.
+* Créez un Sitemap dont les liens pointent vers les sections les plus importantes.
+* Limitez le nombre de liens par page.
+* Concevez un site utile et riche en informations.
+* Rédigez des pages présentant votre contenu de façon claire et pertinente.
+* Identifiez les mots que les internautes sont susceptibles d’employer pour rechercher vos pages.
+* Utilisez ces mêmes termes dans le contenu de votre site.
+* Pour présenter les éléments les plus importants de votre site(noms, contenu, liens, etc.) 
     utilisez du texte plutôt que des éléments graphiques qui peuvent être mal interprétés.
 * Utiliser des attributs ALT afin d’inclure une brève description pour les images.
 * Assurez-vous que les éléments <title> et les attributs alt soient précis et descriptifs.
