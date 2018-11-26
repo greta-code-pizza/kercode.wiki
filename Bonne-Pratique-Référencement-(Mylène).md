@@ -27,10 +27,12 @@ Tous les Alt="" doivent être détaillés également.
     * Rédigez des pages présentant votre contenu de façon claire et pertinente.
     * Identifiez les mots que les internautes sont susceptibles d’employer pour rechercher vos pages.
     * Utilisez ces mêmes termes dans le contenu de votre site.
-    * Pour présenter les éléments les plus importants de votre site (noms, contenu, liens, etc.) utilisez du texte plutôt que des éléments graphiques qui peuvent être mal interprétés.
+    * Pour présenter les éléments les plus importants de votre site (noms, contenu, liens, etc.) 
+    utilisez du texte plutôt que des éléments graphiques qui peuvent être mal interprétés.
     * Utiliser des attributs ALT afin d’inclure une brève description pour les images.
     * Assurez-vous que les éléments <title> et les attributs alt soient précis et descriptifs.
-    * Assurez-vous que vos liens fonctionnent correctement et que le code HTML de vos pages ne présente pas d’erreurs.
+    * Assurez-vous que vos liens fonctionnent correctement et que le code HTML de vos
+    pages ne présente pas d’erreurs.
     * Utilisez des URL propres.
 
 
