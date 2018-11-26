@@ -1,7 +1,7 @@
 Welcome !
 
 
-Je vous mets à disposition des conditions à respecter, pour que notre site soit référencé.
+# Je vous mets à disposition des conditions à respecter, pour que notre site soit référencé.
 
 
 **Pour le contenu textuel** : 
@@ -36,6 +36,7 @@ pages ne présente pas d’erreurs.
 
 
 **A ne pas faire :**
+
 
 De manière générale, éliminez tout ce qui peut inciter vos visiteurs à ne pas faire confiance à votre site ou à le quitter :
 
